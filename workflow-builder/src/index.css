@@ -1,0 +1,24 @@
+/* ══ Global Reset & Dark Theme ══════════════════ */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* ← هذا هو الإصلاح: لون خلفية وكتابة عام للمشروع */
+  background-color: #0f172a;
+  color: #e2e8f0;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+/* إصلاح عام لحقول الإدخال — يمنع المتصفح من تجاهل اللون */
+input, textarea, select, button {
+  font-family: inherit;
+  color: inherit;
+}
